@@ -54,7 +54,7 @@ export default async function Home() {
   return (
     <div className="flex min-h-full flex-1 flex-col items-center justify-center bg-zinc-50 font-sans dark:bg-black">
       <main className="flex w-full max-w-3xl flex-1 flex-col px-6 py-16 sm:px-16 sm:py-32">
-        <p className="text-4xl font-bold leading-6 text-zinc-600 dark:text-zinc-400">
+        <p className="text-3xl font-bold leading-6 text-zinc-600 dark:text-zinc-400">
           Bryan C. Hohs
         </p>
 
