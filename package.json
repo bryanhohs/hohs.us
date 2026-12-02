@@ -4,17 +4,20 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build --webpack",
     "start": "next start",
     "check": "pnpx @biomejs/biome check --write",
     "lint": "pnpx @biomejs/biome lint --write",
     "format": "pnpx @biomejs/biome format --write"
   },
   "dependencies": {
+    "gray-matter": "^4.0.3",
     "next": "16.4.6",
     "postcss": "^8.5.34",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
     "@biomejs/biome": "2.4.2",

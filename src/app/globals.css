@@ -24,3 +24,86 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.markdown {
+  color: var(--foreground);
+  line-height: 1.75;
+}
+
+.markdown > * + * {
+  margin-top: 1rem;
+}
+
+.markdown h1,
+.markdown h2,
+.markdown h3 {
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.markdown h1 {
+  font-size: 1.5rem;
+}
+
+.markdown h2 {
+  font-size: 1.25rem;
+}
+
+.markdown h3 {
+  font-size: 1.125rem;
+}
+
+.markdown a {
+  text-decoration: underline;
+}
+
+.markdown ul,
+.markdown ol {
+  padding-left: 1.5rem;
+}
+
+.markdown ul {
+  list-style-type: disc;
+}
+
+.markdown ol {
+  list-style-type: decimal;
+}
+
+.markdown blockquote {
+  border-left: 3px solid #a1a1aa;
+  padding-left: 1rem;
+  color: #71717a;
+}
+
+.markdown code {
+  border-radius: 0.25rem;
+  background: rgb(161 161 170 / 0.15);
+  padding: 0.125rem 0.25rem;
+  font-family: var(--font-geist-mono);
+}
+
+.markdown pre {
+  overflow-x: auto;
+  border-radius: 0.5rem;
+  background: #18181b;
+  padding: 1rem;
+  color: #fafafa;
+}
+
+.markdown pre code {
+  background: transparent;
+  padding: 0;
+}
+
+.markdown table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.markdown th,
+.markdown td {
+  border: 1px solid #a1a1aa;
+  padding: 0.5rem;
+  text-align: left;
+}
