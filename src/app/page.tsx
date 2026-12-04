@@ -68,7 +68,7 @@ export default async function Home() {
                   className="border-b border-zinc-200 pb-10 last:border-b-0 dark:border-zinc-800"
                   key={`${update.date}-${update.title}`}
                 >
-                  <h2 className="prose underline font-[900] text-zinc-600 dark:text-zinc-400">
+                  <h2 className="prose underline font-[600] text-zinc-600 dark:text-zinc-400">
                     {update.title}
                   </h2>
                   {update.date && (
