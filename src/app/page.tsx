@@ -11,6 +11,11 @@ type Update = {
   content: string;
 };
 
+function formatDate(date: string): string {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(date);
+  return match ? `${match[2]}/${match[3]}/${match[1]}` : date;
+}
+
 async function getUpdates(): Promise<Update[]> {
   "use cache";
   cacheLife("hours");
@@ -72,9 +77,9 @@ export default async function Home() {
                     {update.title}
                   </h2>
                   {update.date && (
-                    <time>
+                    <time dateTime={update.date}>
                       <h3 className="prose mt-1 block font-medium text-sm text-zinc-500 dark:text-zinc-300">
-                        {update.date}
+                        {formatDate(update.date)}
                       </h3>
                     </time>
                   )}
