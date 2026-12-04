@@ -78,7 +78,7 @@ export default async function Home() {
                       </h3>
                     </time>
                   )}
-                  <div className="markdown mt-4">
+                  <div className="not-prose markdown mt-4">
                     <Markdown remarkPlugins={[remarkGfm]}>
                       {update.content}
                     </Markdown>
