@@ -13,7 +13,6 @@
   "dependencies": {
     "gray-matter": "^4.0.3",
     "next": "16.4.6",
-    "postcss": "^8.5.34",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-markdown": "^10.1.0",
@@ -24,10 +23,12 @@
     "@tailwindcss/cli": "^4.3.5",
     "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/turbopack": "4.3.3",
+    "@tailwindcss/typography": "^0.5.20",
     "@types/node": "^20.19.43",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "babel-plugin-react-compiler": "1.0.0",
+    "postcss": "^8.5.34",
     "tailwindcss": "4.3.3",
     "typescript": "^5.9.3"
   },
