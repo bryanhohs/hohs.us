@@ -66,13 +66,13 @@ export default async function Home() {
                   className="border-b border-zinc-200 pb-10 last:border-b-0 dark:border-zinc-800"
                   key={`${update.date}-${update.title}`}
                 >
-                  <h2 className="prose font-bold">{update.title}</h2>
+                  <h2 className="prose font-bold text-zinc-600 dark:text-zinc-400">{update.title}</h2>
                   {update.date && (
-                    <time className="prose md:prose-sm lg:prose-md mt-1 block text-sm text-zinc-500 dark:text-zinc-400">
+                    <time className="prose mt-1 block text-sm text-zinc-500 dark:text-zinc-400">
                       {update.date}
                     </time>
                   )}
-                  <div className="prose markdown mt-4">
+                  <div className="markdown mt-4">
                     <Markdown remarkPlugins={[remarkGfm]}>
                       {update.content}
                     </Markdown>
