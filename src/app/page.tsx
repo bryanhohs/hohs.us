@@ -54,7 +54,7 @@ export default async function Home() {
   return (
     <div className="flex min-h-full flex-1 flex-col items-center justify-center bg-zinc-50 font-sans dark:bg-black">
       <main className="flex w-full max-w-3xl flex-1 flex-col px-6 py-16 sm:px-16 sm:py-32">
-        <p className="prose md:prose-lg lg:prose-xl text-3xl font-bold leading-6 text-zinc-600 dark:text-zinc-400">
+        <p className="prose text-3xl font-bold leading-6 text-zinc-600 dark:text-zinc-400">
           Bryan C. Hohs
         </p>
 
@@ -66,13 +66,13 @@ export default async function Home() {
                   className="border-b border-zinc-200 pb-10 last:border-b-0 dark:border-zinc-800"
                   key={`${update.date}-${update.title}`}
                 >
-                  <h2 className="prose md:prose-lg lg:prose-xl font-bold">{update.title}</h2>
+                  <h2 className="prose font-bold">{update.title}</h2>
                   {update.date && (
                     <time className="prose md:prose-sm lg:prose-md mt-1 block text-sm text-zinc-500 dark:text-zinc-400">
                       {update.date}
                     </time>
                   )}
-                  <div className="prose md:prose-lg lg:prose-xl markdown mt-4">
+                  <div className="prose markdown mt-4">
                     <Markdown remarkPlugins={[remarkGfm]}>
                       {update.content}
                     </Markdown>
@@ -83,7 +83,7 @@ export default async function Home() {
           </section>
         )}
 
-        <footer className="prose md:prose-sm lg:prose-md mt-auto pt-16 text-sm leading-6 text-zinc-600 dark:text-zinc-400">
+        <footer className="prose mt-auto pt-16 text-sm leading-6 text-zinc-600 dark:text-zinc-400">
           &copy; 2026 Bryan C. Hohs
         </footer>
       </main>
