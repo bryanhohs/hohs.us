@@ -54,9 +54,11 @@ export default async function Home() {
   return (
     <div className="flex min-h-full flex-1 flex-col items-center justify-center bg-zinc-50 font-sans dark:bg-black">
       <main className="flex w-full max-w-3xl flex-1 flex-col px-6 py-16 sm:px-16 sm:py-32">
-        <p className="prose text-3xl font-bold leading-6 text-zinc-600 dark:text-zinc-400">
-          Bryan C. Hohs
-        </p>
+        <header className="flex flex-col gap-6">
+          <p className="prose text-3xl font-bold leading-6 text-zinc-600 dark:text-zinc-400">
+            Bryan C. Hohs
+          </p>
+        </header>
 
         {updates.length > 0 && (
           <section className="mt-12" aria-label="Updates">
@@ -68,7 +70,7 @@ export default async function Home() {
                 >
                   <h2 className="prose font-bold text-zinc-600 dark:text-zinc-400">{update.title}</h2>
                   {update.date && (
-                    <time className="prose mt-1 block text-sm text-zinc-500 dark:text-zinc-400">
+                    <time className="prose mt-1 block text-sm text-zinc-500 dark:text-zinc-300">
                       {update.date}
                     </time>
                   )}
@@ -83,8 +85,10 @@ export default async function Home() {
           </section>
         )}
 
-        <footer className="prose mt-auto pt-16 text-sm leading-6 text-zinc-600 dark:text-zinc-400">
-          &copy; 2026 Bryan C. Hohs
+        <footer className="mt-auto pt-16">
+          <p className="prose text-sm leading-6 text-zinc-600 dark:text-zinc-400">
+            &copy; 2026 Bryan C. Hohs
+          </p>
         </footer>
       </main>
     </div>
