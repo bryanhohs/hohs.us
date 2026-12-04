@@ -55,9 +55,9 @@ export default async function Home() {
     <div className="flex min-h-full flex-1 flex-col items-center justify-center bg-zinc-50 font-sans dark:bg-black">
       <main className="flex w-full max-w-3xl flex-1 flex-col px-6 py-16 sm:px-16 sm:py-32">
         <header className="flex flex-col gap-6">
-          <p className="prose text-3xl font-bold leading-6 text-zinc-600 dark:text-zinc-400">
+          <h1 className="prose text-3xl font-bold leading-6 text-zinc-600 dark:text-zinc-400">
             Bryan C. Hohs
-          </p>
+          </h1>
         </header>
 
         {updates.length > 0 && (
@@ -68,10 +68,14 @@ export default async function Home() {
                   className="border-b border-zinc-200 pb-10 last:border-b-0 dark:border-zinc-800"
                   key={`${update.date}-${update.title}`}
                 >
-                  <h2 className="prose font-bold text-zinc-600 dark:text-zinc-400">{update.title}</h2>
+                  <h2 className="prose font-bold text-zinc-600 dark:text-zinc-400">
+                    {update.title}
+                  </h2>
                   {update.date && (
-                    <time className="prose mt-1 block text-sm text-zinc-500 dark:text-zinc-300">
-                      {update.date}
+                    <time>
+                      <h3 className="prose mt-1 block text-sm text-zinc-500 dark:text-zinc-300">
+                        {update.date}
+                      </h3>
                     </time>
                   )}
                   <div className="markdown mt-4">
