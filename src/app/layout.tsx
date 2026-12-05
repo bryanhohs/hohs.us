@@ -15,7 +15,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Bryan C. Hohs",
+  title: {
+    default: "Bryan C. Hohs",
+    template: "Bryan C. Hohs - %s",
+  },
   description: "Bryan C. Hohs is CEO of his own business and a software developer specializing in creating innovative web applications.",
   keywords: "Bryan C. Hohs, software developer, web applications, CEO, technology, innovation, programming, coding, software engineering, web development, business owner, tech entrepreneur, digital solutions, software solutions, technology consulting, software design, application development, software architecture, technology leadership, software project management",
   authors: [{ name: "Bryan C. Hohs", url: "https://www.hohs.us" }],

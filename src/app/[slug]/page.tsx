@@ -1,8 +1,21 @@
 import { Suspense } from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { getUpdates } from "@/content/updates";
 import { UpdateDetails } from "./update-details";
 
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const update = (await getUpdates()).find((item) => item.slug === slug);
+
+  return {
+    title: update?.title,
+  };
+}
 
 export async function generateStaticParams() {
   const updates = await getUpdates();
