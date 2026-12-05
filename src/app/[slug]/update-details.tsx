@@ -27,7 +27,7 @@ export async function UpdateDetails({
           </span>
         </time>
       )}
-      <div className="not-prose markdown mt-6">
+      <div className="not-prose markdown mt-4">
         <Markdown remarkPlugins={[remarkGfm]}>{update.content}</Markdown>
       </div>
     </article>
