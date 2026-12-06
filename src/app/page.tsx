@@ -11,7 +11,7 @@ export default async function Home() {
       <main className="flex w-full max-w-3xl flex-1 flex-col px-6 py-16 sm:px-16 sm:py-32">
         <header className="flex flex-col gap-6">
           <h1>
-            <Link href="https://www.hohs.us" className="prose no-underline text-4xl font-[900] leading-6 text-zinc-600 dark:text-zinc-400 ">
+            <Link href="/" className="prose no-underline text-4xl font-[900] leading-6 text-zinc-600 dark:text-zinc-400 ">
             Bryan C. Hohs
             </Link>
           </h1>
@@ -53,7 +53,7 @@ export default async function Home() {
 
         <footer className="mt-auto pt-16">
           <p>
-            <Link href="https://www.hohs.us" className="prose no-underline text-sm font-medium leading-6 text-zinc-600 dark:text-zinc-400">
+            <Link href="/" className="prose no-underline text-sm font-medium leading-6 text-zinc-600 dark:text-zinc-400">
               &copy; 2026 Bryan C. Hohs
             </Link>
           </p>
