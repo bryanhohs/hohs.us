@@ -17,14 +17,14 @@ Open [http://localhost:3000](http://localhost:3000) to view the site locally.
 
 ## Scripts
 
-| Command | Description |
-| --- | --- |
-| `pnpm dev` | Start the local development server |
-| `pnpm build` | Create a production build |
-| `pnpm start` | Serve the production build |
-| `pnpm check` | Check and format files with Biome |
-| `pnpm lint` | Lint files with Biome |
-| `pnpm format` | Format files with Biome |
+| Command       | Description                        |
+| ------------- | ---------------------------------- |
+| `pnpm dev`    | Start the local development server |
+| `pnpm build`  | Create a production build          |
+| `pnpm start`  | Serve the production build         |
+| `pnpm check`  | Check and format files with Biome  |
+| `pnpm lint`   | Lint files with Biome              |
+| `pnpm format` | Format files with Biome            |
 
 ## Updating the Site
 
@@ -34,6 +34,7 @@ Create a file using the format `YYYY-MM-DD-title.md` and add frontmatter:
 
 ```markdown
 ---
+
 title: "Update title"
 date: "2026-12-03"
 ---
