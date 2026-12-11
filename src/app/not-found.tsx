@@ -1,5 +1,3 @@
-import "./globals.css";
-
 "use client";
 
 export default function NotFound() {
