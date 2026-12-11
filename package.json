@@ -1,38 +1,38 @@
 {
-	"name": "hohs.us",
-	"version": "1.0.0",
-	"private": true,
-	"scripts": {
-		"dev": "next dev",
-		"build": "next build",
-		"start": "next start",
-		"check": "pnpx @biomejs/biome check --write",
-		"lint": "pnpx @biomejs/biome lint --write",
-		"format": "pnpx @biomejs/biome format --write"
-	},
-	"dependencies": {
-		"@vercel/analytics": "^2.0.1",
-		"@vercel/speed-insights": "^2.1.1",
-		"gray-matter": "^4.0.3",
-		"next": "16.4.6",
-		"react": "19.3.0",
-		"react-dom": "19.3.0",
-		"react-markdown": "^10.1.0",
-		"remark-gfm": "^4.0.1"
-	},
-	"devDependencies": {
-		"@biomejs/biome": "2.4.2",
-		"@tailwindcss/cli": "^4.3.5",
-		"@tailwindcss/postcss": "^4.3.5",
-		"@tailwindcss/turbopack": "4.3.3",
-		"@tailwindcss/typography": "^0.5.20",
-		"@types/node": "^20.19.43",
-		"@types/react": "^19.3.3",
-		"@types/react-dom": "^19.3.0",
-		"babel-plugin-react-compiler": "1.0.0",
-		"postcss": "^8.5.34",
-		"tailwindcss": "4.3.3",
-		"typescript": "^5.9.3"
-	},
-	"packageManager": "pnpm@12.28.0"
+  "name": "hohs.us",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "check": "pnpx @biomejs/biome check --write",
+    "lint": "pnpx @biomejs/biome lint --write",
+    "format": "pnpx @biomejs/biome format --write"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "@vercel/speed-insights": "^2.1.1",
+    "gray-matter": "^4.0.3",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.4.2",
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@tailwindcss/typography": "^0.5.20",
+    "@types/node": "^20.19.43",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "babel-plugin-react-compiler": "1.0.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5.9.3"
+  },
+  "packageManager": "pnpm@12.28.0"
 }
