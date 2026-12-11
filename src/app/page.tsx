@@ -2,6 +2,8 @@ import Link from "next/link";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { formatDate, getUpdates } from "@/content/updates";
+import Footer from "./components/footer";
+import Header from "./components/header";
 
 export default async function Home() {
 	const updates = await getUpdates();
@@ -9,16 +11,7 @@ export default async function Home() {
 	return (
 		<div className="flex min-h-full flex-1 flex-col items-center justify-center bg-zinc-50 font-sans dark:bg-black">
 			<main className="flex w-full max-w-3xl flex-1 flex-col px-6 py-16 sm:px-16 sm:py-32">
-				<header className="flex flex-col gap-6">
-					<h1>
-						<Link
-							href="/"
-							className="prose no-underline text-4xl font-[900] leading-6 text-zinc-600 dark:text-zinc-400 "
-						>
-							Bryan C. Hohs
-						</Link>
-					</h1>
-				</header>
+				<Header />
 
 				{updates.length > 0 && (
 					<section className="mt-12" aria-label="Updates">
@@ -54,16 +47,7 @@ export default async function Home() {
 					</section>
 				)}
 
-				<footer className="mt-auto pt-16">
-					<p>
-						<Link
-							href="/"
-							className="prose no-underline text-sm font-medium leading-6 text-zinc-600 dark:text-zinc-400"
-						>
-							&copy; 2026 Bryan C. Hohs
-						</Link>
-					</p>
-				</footer>
+				<Footer />
 			</main>
 		</div>
 	);
