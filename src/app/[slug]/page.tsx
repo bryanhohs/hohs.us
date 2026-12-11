@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Suspense } from "react";
 import { getUpdates } from "@/content/updates";
 import { UpdateDetails } from "./update-details";
