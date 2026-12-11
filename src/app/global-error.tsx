@@ -14,7 +14,8 @@ export default function GlobalError({
 		console.error(error);
 	}, [error]);
 
-	const message = error instanceof Error ? error.message : "An unexpected error occurred.";
+	const message =
+		error instanceof Error ? error.message : "An unexpected error occurred.";
 
 	return (
 		<html lang="en">

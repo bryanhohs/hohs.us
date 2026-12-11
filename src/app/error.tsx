@@ -13,7 +13,8 @@ export default function ErrorPage({
 		console.error(error);
 	}, [error]);
 
-	const message = error instanceof Error ? error.message : "An unexpected error occurred.";
+	const message =
+		error instanceof Error ? error.message : "An unexpected error occurred.";
 
 	return (
 		<main className="flex min-h-full flex-1 flex-col items-center justify-center px-6 py-16 text-center">
