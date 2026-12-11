@@ -1,0 +1,11 @@
+{
+	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
+	"extends": ["config:best-practices"],
+	"timezone": "America/Chicago",
+	"schedule": "before 5am every weekday",
+	"lockFileMaintenance": {
+		"enabled": true,
+		"schedule": "after 10pm on sunday"
+	},
+	"packageRules": [{ "matchUpdateTypes": ["patch"], "automerge": true }]
+}
