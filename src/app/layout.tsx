@@ -15,6 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+	metadataBase: new URL("https://www.hohs.us"),
 	title: {
 		default: "Bryan C. Hohs",
 		template: "Bryan C. Hohs - %s",
