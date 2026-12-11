@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { getUpdates } from "@/content/updates";
-import { UpdateDetails } from "./update-details";
 import Footer from "../components/footer";
 import Header from "../components/header";
+import { UpdateDetails } from "./update-details";
 
 export async function generateMetadata({
 	params,
