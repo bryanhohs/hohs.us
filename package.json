@@ -4,7 +4,7 @@
 	"private": true,
 	"scripts": {
 		"dev": "next dev",
-		"build": "next build --webpack",
+		"build": "next build",
 		"start": "next start",
 		"check": "pnpx @biomejs/biome check --write",
 		"lint": "pnpx @biomejs/biome lint --write",
@@ -34,5 +34,5 @@
 		"tailwindcss": "4.3.3",
 		"typescript": "^5.9.3"
 	},
-	"packageManager": "pnpm@12.26.0"
+	"packageManager": "pnpm@12.28.0"
 }
