@@ -22,9 +22,9 @@ export async function UpdateDetails({
 			</h1>
 			{update.date && (
 				<time dateTime={update.date}>
-					<span className="prose mt-1 block font-medium text-sm text-zinc-500 dark:text-zinc-300">
+					<h2 className="prose mt-1 block font-medium text-sm text-zinc-500 dark:text-zinc-300">
 						{formatDate(update.date)}
-					</span>
+					</h2>
 				</time>
 			)}
 			<div className="not-prose markdown mt-4">
