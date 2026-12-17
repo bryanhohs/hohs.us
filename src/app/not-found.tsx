@@ -1,5 +1,7 @@
 "use client";
 
+import "./globals.css";
+
 export default function NotFound() {
 	return (
 		<div className="flex flex-col items-center w-full h-full z-10 my-75">
