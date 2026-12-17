@@ -21,7 +21,7 @@ export default async function Home() {
 									className="border-b border-zinc-200 pb-10 last:border-b-0 dark:border-zinc-800"
 									key={`${update.date}-${update.title}`}
 								>
-									<h1 className="">
+									<h1 className="prose text-2xl font-bold text-zinc-900 dark:text-white">
 										<Link
 											className="prose underline font-[600] text-zinc-600 dark:text-zinc-400"
 											href={`/${update.slug}`}
